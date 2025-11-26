@@ -32,8 +32,8 @@ app.use(bodyParser.urlencoded({extended: true}));
 app.use(bodyParser.json());
 
 const supabase = 
-    supabaseClient.createClient('https://minhaurl', 
-        'minhaAPIKey')
+    supabaseClient.createClient('https://jytkpevfupeortqnvxlh.supabase.co', 
+        'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp5dGtwZXZmdXBlb3J0cW52eGxoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQxNzkyNzQsImV4cCI6MjA3OTc1NTI3NH0.AgyPxhtpIQzR3sGasq1PkuNHuaYeJS5EHPpe1AIaHQ0')
 
 
 app.get('/products', async (req, res) => {
@@ -112,4 +112,5 @@ app.get('*', (req, res) => {
 
 app.listen(3000, () => {
     console.log(`> Ready on http://localhost:3000`);
+
 });
