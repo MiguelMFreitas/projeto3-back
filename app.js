@@ -33,7 +33,7 @@ app.use(bodyParser.json());
 
 const supabase = 
     supabaseClient.createClient('https://tqccpdskvxscmbojeauj.supabase.co', 
-        'COLE_A_CHAVE_AQUI')
+        'https://github.com/MiguelMFreitas/projeto3-back/edit/main/app.js')
 
 
 app.get('/products', async (req, res) => {
