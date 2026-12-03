@@ -33,7 +33,7 @@ app.use(bodyParser.json());
 
 const supabase = 
     supabaseClient.createClient('https://tqccpdskvxscmbojeauj.supabase.co', 
-        'https://github.com/MiguelMFreitas/projeto3-back/edit/main/app.js')
+        'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRxY2NwZHNrdnhzY21ib2plYXVqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzMjAwMjUsImV4cCI6MjExMTg5NjAyNX0.Qq2VgIqyNvZE7KjBqEnMscuzagIHiGaU2pKomh3d_h4')
 
 
 app.get('/products', async (req, res) => {
